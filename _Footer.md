@@ -1,0 +1,1 @@
+GHDO is a completely free domain hosting service that allows anyone to get free domains for there github domains, glitch, or Heroku sites! We don’t remove SEO tags, or anything else .tk domains do, [read here for why .tk domains suck](https://techtheway.com/why-is-dot-tk-domain-a-big-no-no/)
